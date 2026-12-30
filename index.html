@@ -35,11 +35,26 @@
                 height: auto;
                 z-index: 9999;
             }
-            #honey
+            #honey-plus-arrow
             {
                 position: fixed;
                 bottom: 15px;
                 left: 20px;
+                z-index: 9999;
+            }
+            #up-arrow
+            {
+                position: absolute;
+                bottom: 20%;
+                left: -37%;
+                width: 375px;
+                height: auto;
+                z-index: 9998;
+            }
+            #honey
+            {
+                position: relative;
+                display: block;
                 width: 200px;
                 height: auto;
                 z-index: 9999;
@@ -54,6 +69,9 @@
         <img src = "Basic_Bee.png" alt = "Basic Bee" id = "basic-bee">
         <img src = "Bear_Bee.png" alt = "Bear Bee" id = "bear-bee">
         <img src = "OnettNPC.png" alt = "Onett" id = "onett">
-        <img src = "Honey.png" alt = "Honey" id = "honey">
+        <div id = "honey-plus-arrow">
+            <img src = "Up_arrow.png" alt = "Up Arrow" id = "up-arrow">
+            <img src = "Honey.png" alt = "Honey" id = "honey">
+        </div>
     </body>  
 </html>
